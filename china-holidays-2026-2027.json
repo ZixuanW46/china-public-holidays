@@ -1,0 +1,602 @@
+{
+  "schema": "https://chinafootnotes.com/schemas/china-public-holidays/v1",
+  "id": "holiday-calendar",
+  "checkedAt": "2026-12-07",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "China Footnotes (chinafootnotes.com/tools/holiday-calendar)",
+  "coveredYears": [
+    2026,
+    2027
+  ],
+  "officialSourceSummary": "Derived from the State Council General Office notices for 2026 (国办发明电〔2025〕7号, published 2025-11-04) and 2027 (国办发明电〔2026〕10号, published 2026-11-05), State Council Decree No. 795 on statutory holiday allocations, and China Railway 12306's 15-day advance booking rule.",
+  "ticketRule": {
+    "advanceDays": 15,
+    "inclusiveOfTravelDay": true,
+    "offsetDays": -14,
+    "label": "12306 general 15-day advance ticket sale rule (counting the travel day)",
+    "caveat": "Sale-open dates are calculated strictly as travel date minus 14 calendar days from China Railway 12306's general 15-day rule (counting the day of departure). They are arithmetic estimates, not an announced special timetable; release times of day vary by departure station.",
+    "sourceIds": [
+      "12306-rules",
+      "bjd-2026-cny-trains",
+      "ithome-12306"
+    ]
+  },
+  "periods": [
+    {
+      "id": "2026-new-year",
+      "year": 2026,
+      "name": "New Year's Day",
+      "shortName": "New Year 2026",
+      "nameZh": "元旦",
+      "start": "2026-01-01",
+      "end": "2026-01-03",
+      "days": 3,
+      "holidayDay": "2026-01-01",
+      "statutoryDates": [
+        "2026-01-01"
+      ],
+      "makeupWorkdays": [
+        "2026-01-04"
+      ],
+      "crowdLevel": "high",
+      "noticeSummary": "3-day break (Thu–Sat), followed by Sunday make-up workday on 4 Jan 2026.",
+      "travellerNote": "Domestic city-break surge; offices and schools work on Sun 4 Jan, so morning rush hour applies on a Sunday.",
+      "sourceIds": [
+        "gov-holidays-2026"
+      ],
+      "railSaleOpenStart": "2025-12-18",
+      "railSaleOpenEnd": "2025-12-20"
+    },
+    {
+      "id": "2026-cny",
+      "year": 2026,
+      "name": "Chinese New Year (Spring Festival)",
+      "shortName": "CNY 2026",
+      "nameZh": "春节",
+      "start": "2026-02-15",
+      "end": "2026-02-23",
+      "days": 9,
+      "holidayDay": "2026-02-17",
+      "cnyEve": "2026-02-16",
+      "statutoryDates": [
+        "2026-02-16",
+        "2026-02-17",
+        "2026-02-18",
+        "2026-02-19"
+      ],
+      "makeupWorkdays": [
+        "2026-02-14",
+        "2026-02-28"
+      ],
+      "crowdLevel": "extreme",
+      "noticeSummary": "9-day break (15–23 Feb 2026) anchored around CNY Eve (Mon 16 Feb) and Lunar Day 1 (Tue 17 Feb), with two Saturday make-up workdays.",
+      "travellerNote": "Major intercity Chunyun rail pressure, popular sights sell out early, and small neighbourhood eateries often close for the first few days while malls and large museums stay open.",
+      "sourceIds": [
+        "gov-holidays-2026",
+        "state-council-decree-795"
+      ],
+      "railSaleOpenStart": "2026-02-01",
+      "railSaleOpenEnd": "2026-02-09"
+    },
+    {
+      "id": "2026-qingming",
+      "year": 2026,
+      "name": "Qingming Festival",
+      "shortName": "Qingming 2026",
+      "nameZh": "清明节",
+      "start": "2026-04-04",
+      "end": "2026-04-06",
+      "days": 3,
+      "holidayDay": "2026-04-05",
+      "statutoryDates": [
+        "2026-04-05"
+      ],
+      "makeupWorkdays": [],
+      "crowdLevel": "high",
+      "noticeSummary": "3-day weekend break (Sat–Mon) with no make-up workdays.",
+      "travellerNote": "Mon 6 Apr is an arranged rest day rather than the statutory day itself; check individual museum notices before going on Monday.",
+      "sourceIds": [
+        "gov-holidays-2026"
+      ],
+      "railSaleOpenStart": "2026-03-21",
+      "railSaleOpenEnd": "2026-03-23"
+    },
+    {
+      "id": "2026-labour-day",
+      "year": 2026,
+      "name": "Labour Day",
+      "shortName": "May Day 2026",
+      "nameZh": "劳动节",
+      "start": "2026-05-01",
+      "end": "2026-05-05",
+      "days": 5,
+      "holidayDay": "2026-05-01",
+      "statutoryDates": [
+        "2026-05-01",
+        "2026-05-02"
+      ],
+      "makeupWorkdays": [
+        "2026-05-09"
+      ],
+      "crowdLevel": "extreme",
+      "noticeSummary": "5-day break (Fri–Tue) with a Saturday make-up workday on 9 May 2026.",
+      "travellerNote": "Top domestic tourism peak alongside October; hotels and timed-entry tickets sell out weeks ahead.",
+      "sourceIds": [
+        "gov-holidays-2026",
+        "state-council-decree-795"
+      ],
+      "railSaleOpenStart": "2026-04-17",
+      "railSaleOpenEnd": "2026-04-21"
+    },
+    {
+      "id": "2026-dragon-boat",
+      "year": 2026,
+      "name": "Dragon Boat Festival",
+      "shortName": "Dragon Boat 2026",
+      "nameZh": "端午节",
+      "start": "2026-06-19",
+      "end": "2026-06-21",
+      "days": 3,
+      "holidayDay": "2026-06-19",
+      "statutoryDates": [
+        "2026-06-19"
+      ],
+      "makeupWorkdays": [],
+      "crowdLevel": "high",
+      "noticeSummary": "Natural 3-day weekend (Fri–Sun) with no make-up workdays.",
+      "travellerNote": "Shorter regional trips peak around lakes and old towns; normal Saturday/Sunday sights stay open.",
+      "sourceIds": [
+        "gov-holidays-2026"
+      ],
+      "railSaleOpenStart": "2026-06-05",
+      "railSaleOpenEnd": "2026-06-07"
+    },
+    {
+      "id": "2026-mid-autumn",
+      "year": 2026,
+      "name": "Mid-Autumn Festival",
+      "shortName": "Mid-Autumn 2026",
+      "nameZh": "中秋节",
+      "start": "2026-09-25",
+      "end": "2026-09-27",
+      "days": 3,
+      "holidayDay": "2026-09-25",
+      "statutoryDates": [
+        "2026-09-25"
+      ],
+      "makeupWorkdays": [],
+      "crowdLevel": "high",
+      "noticeSummary": "Natural 3-day weekend (Fri–Sun), separate from National Day week.",
+      "travellerNote": "Sits just ahead of National Day week (its Sun 20 Sep make-up workday preceded this break). Many sights extend evening hours.",
+      "sourceIds": [
+        "gov-holidays-2026"
+      ],
+      "railSaleOpenStart": "2026-09-11",
+      "railSaleOpenEnd": "2026-09-13"
+    },
+    {
+      "id": "2026-national-day",
+      "year": 2026,
+      "name": "National Day Golden Week",
+      "shortName": "Golden Week 2026",
+      "nameZh": "国庆节",
+      "start": "2026-10-01",
+      "end": "2026-10-07",
+      "days": 7,
+      "holidayDay": "2026-10-01",
+      "statutoryDates": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03"
+      ],
+      "makeupWorkdays": [
+        "2026-09-20",
+        "2026-10-10"
+      ],
+      "crowdLevel": "extreme",
+      "noticeSummary": "7-day Golden Week (Thu–Wed) with make-up workdays on Sun 20 Sep and Sat 10 Oct 2026.",
+      "travellerNote": "Highest-volume week of the year at iconic landmarks and metro stations; most Monday/Tuesday museums open through the week by special notice.",
+      "sourceIds": [
+        "gov-holidays-2026"
+      ],
+      "railSaleOpenStart": "2026-09-17",
+      "railSaleOpenEnd": "2026-09-23"
+    },
+    {
+      "id": "2027-new-year",
+      "year": 2027,
+      "name": "New Year's Day",
+      "shortName": "New Year 2027",
+      "nameZh": "元旦",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "days": 3,
+      "holidayDay": "2027-01-01",
+      "statutoryDates": [
+        "2027-01-01"
+      ],
+      "makeupWorkdays": [],
+      "crowdLevel": "high",
+      "noticeSummary": "Clean 3-day weekend (Fri 1 Jan – Sun 3 Jan 2027) with no make-up workdays.",
+      "travellerNote": "Busy short domestic break over Friday–Sunday; intercity rail tickets for 1 Jan open 15 days ahead (18 Dec 2026 under the general rule).",
+      "sourceIds": [
+        "gov-holidays-2027"
+      ],
+      "railSaleOpenStart": "2026-12-18",
+      "railSaleOpenEnd": "2026-12-20"
+    },
+    {
+      "id": "2027-cny",
+      "year": 2027,
+      "name": "Chinese New Year (Spring Festival)",
+      "shortName": "CNY 2027",
+      "nameZh": "春节",
+      "presetId": "cny-2027",
+      "start": "2027-02-05",
+      "end": "2027-02-13",
+      "days": 9,
+      "holidayDay": "2027-02-06",
+      "cnyEve": "2027-02-05",
+      "statutoryDates": [
+        "2027-02-05",
+        "2027-02-06",
+        "2027-02-07",
+        "2027-02-08"
+      ],
+      "makeupWorkdays": [
+        "2027-01-31",
+        "2027-02-14"
+      ],
+      "crowdLevel": "extreme",
+      "noticeSummary": "9-day break (Fri 5 Feb CNY Eve – Sat 13 Feb 2027). Sunday 31 Jan and Sunday 14 Feb 2027 are official make-up workdays.",
+      "travellerNote": "Mon 8 Feb is a statutory holiday (Monday-closed museums open per regular holiday rules), whereas Tue 9 Feb is an arranged rest day (verify Tuesday museums). Sanxingdui Museum closes on CNY Eve (Fri 5 Feb). Train rush tickets open 15 days ahead.",
+      "sourceIds": [
+        "gov-holidays-2027",
+        "state-council-decree-795",
+        "hko-2027"
+      ],
+      "railSaleOpenStart": "2027-01-22",
+      "railSaleOpenEnd": "2027-01-30"
+    },
+    {
+      "id": "2027-qingming",
+      "year": 2027,
+      "name": "Qingming Festival",
+      "shortName": "Qingming 2027",
+      "nameZh": "清明节",
+      "start": "2027-04-03",
+      "end": "2027-04-05",
+      "days": 3,
+      "holidayDay": "2027-04-05",
+      "statutoryDates": [
+        "2027-04-05"
+      ],
+      "makeupWorkdays": [],
+      "crowdLevel": "high",
+      "noticeSummary": "Natural 3-day weekend (Sat 3 Apr – Mon 5 Apr 2027) with no make-up workdays.",
+      "travellerNote": "Mon 5 Apr 2027 IS the statutory Qingming day, so Monday-closed museums that exempt statutory holidays open normally (some shift Tuesday closure to 6 Apr).",
+      "sourceIds": [
+        "gov-holidays-2027",
+        "hko-2027"
+      ],
+      "railSaleOpenStart": "2027-03-20",
+      "railSaleOpenEnd": "2027-03-22"
+    },
+    {
+      "id": "2027-labour-day",
+      "year": 2027,
+      "name": "Labour Day",
+      "shortName": "May Day 2027",
+      "nameZh": "劳动节",
+      "presetId": "may-day-2027",
+      "start": "2027-05-01",
+      "end": "2027-05-05",
+      "days": 5,
+      "holidayDay": "2027-05-01",
+      "statutoryDates": [
+        "2027-05-01",
+        "2027-05-02"
+      ],
+      "makeupWorkdays": [
+        "2027-05-08"
+      ],
+      "crowdLevel": "extreme",
+      "noticeSummary": "5-day break (Sat 1 May – Wed 5 May 2027) plus Saturday 8 May 2027 make-up workday.",
+      "travellerNote": "Mon 3 May, Tue 4 May and Wed 5 May are arranged rest days rather than the 1–2 May statutory days; major museums usually open through the break by special notice, so confirm dated holiday notices.",
+      "sourceIds": [
+        "gov-holidays-2027",
+        "state-council-decree-795"
+      ],
+      "railSaleOpenStart": "2027-04-17",
+      "railSaleOpenEnd": "2027-04-21"
+    },
+    {
+      "id": "2027-dragon-boat",
+      "year": 2027,
+      "name": "Dragon Boat Festival",
+      "shortName": "Dragon Boat 2027",
+      "nameZh": "端午节",
+      "start": "2027-06-09",
+      "end": "2027-06-09",
+      "days": 1,
+      "holidayDay": "2027-06-09",
+      "statutoryDates": [
+        "2027-06-09"
+      ],
+      "makeupWorkdays": [],
+      "crowdLevel": "moderate",
+      "noticeSummary": "Single midweek Wednesday off (9 Jun 2027) with no weekend swap (不调休).",
+      "travellerNote": "Far less crowded than 3-day swapped breaks, and Wed 9 Jun is a statutory holiday so Wednesday-closed Shanghai Urban Planning Exhibition Hall falls under holiday-open rules.",
+      "sourceIds": [
+        "gov-holidays-2027",
+        "hko-2027"
+      ],
+      "railSaleOpenStart": "2027-05-26",
+      "railSaleOpenEnd": "2027-05-26"
+    },
+    {
+      "id": "2027-mid-autumn",
+      "year": 2027,
+      "name": "Mid-Autumn Festival",
+      "shortName": "Mid-Autumn 2027",
+      "nameZh": "中秋节",
+      "start": "2027-09-15",
+      "end": "2027-09-15",
+      "days": 1,
+      "holidayDay": "2027-09-15",
+      "statutoryDates": [
+        "2027-09-15"
+      ],
+      "makeupWorkdays": [],
+      "crowdLevel": "moderate",
+      "noticeSummary": "Single midweek Wednesday off (15 Sep 2027) with no weekend swap (不调休).",
+      "travellerNote": "Mild crowding compared with multi-day breaks. Note Wed 15 Sep is statutory (check Shanghai Urban Planning Exhibition Hall holiday opening); National Day's Sun 26 Sep make-up workday sits 11 days later.",
+      "sourceIds": [
+        "gov-holidays-2027",
+        "hko-2027"
+      ],
+      "railSaleOpenStart": "2027-09-01",
+      "railSaleOpenEnd": "2027-09-01"
+    },
+    {
+      "id": "2027-national-day",
+      "year": 2027,
+      "name": "National Day Golden Week",
+      "shortName": "Golden Week 2027",
+      "nameZh": "国庆节",
+      "presetId": "golden-week-2027",
+      "start": "2027-10-01",
+      "end": "2027-10-07",
+      "days": 7,
+      "holidayDay": "2027-10-01",
+      "statutoryDates": [
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "makeupWorkdays": [
+        "2027-09-26",
+        "2027-10-09"
+      ],
+      "crowdLevel": "extreme",
+      "noticeSummary": "7-day Golden Week (Fri 1 Oct – Thu 7 Oct 2027). Sunday 26 Sep and Saturday 9 Oct 2027 are official make-up workdays.",
+      "travellerNote": "Peak autumn travel week nationwide: museums typically publish 1–7 Oct special opening notices covering Mon 4 Oct & Tue 5 Oct, while Zhejiang Provincial Museum shifts its Monday closure to the day after the holiday (8 Oct).",
+      "sourceIds": [
+        "gov-holidays-2027",
+        "state-council-decree-795"
+      ],
+      "railSaleOpenStart": "2027-09-17",
+      "railSaleOpenEnd": "2027-09-23"
+    }
+  ],
+  "holidays": [
+    "2026-01-01",
+    "2026-01-02",
+    "2026-01-03",
+    "2026-02-15",
+    "2026-02-16",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-21",
+    "2026-02-22",
+    "2026-02-23",
+    "2026-04-04",
+    "2026-04-05",
+    "2026-04-06",
+    "2026-05-01",
+    "2026-05-02",
+    "2026-05-03",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-06-19",
+    "2026-06-20",
+    "2026-06-21",
+    "2026-09-25",
+    "2026-09-26",
+    "2026-09-27",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-03",
+    "2026-10-04",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-08",
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-04-03",
+    "2027-04-04",
+    "2027-04-05",
+    "2027-05-01",
+    "2027-05-02",
+    "2027-05-03",
+    "2027-05-04",
+    "2027-05-05",
+    "2027-06-09",
+    "2027-09-15",
+    "2027-10-01",
+    "2027-10-02",
+    "2027-10-03",
+    "2027-10-04",
+    "2027-10-05",
+    "2027-10-06",
+    "2027-10-07"
+  ],
+  "makeupWorkdays": [
+    {
+      "date": "2026-01-04",
+      "periodId": "2026-new-year",
+      "year": 2026,
+      "summary": "Sunday working day replacing the Fri 2 Jan day off for New Year 2026."
+    },
+    {
+      "date": "2026-02-14",
+      "periodId": "2026-cny",
+      "year": 2026,
+      "summary": "Saturday working day before the 2026 Chinese New Year break."
+    },
+    {
+      "date": "2026-02-28",
+      "periodId": "2026-cny",
+      "year": 2026,
+      "summary": "Saturday working day after the 2026 Chinese New Year break."
+    },
+    {
+      "date": "2026-05-09",
+      "periodId": "2026-labour-day",
+      "year": 2026,
+      "summary": "Saturday working day after the 2026 Labour Day break."
+    },
+    {
+      "date": "2026-09-20",
+      "periodId": "2026-national-day",
+      "year": 2026,
+      "summary": "Sunday working day swapped into the 2026 National Day Golden Week."
+    },
+    {
+      "date": "2026-10-10",
+      "periodId": "2026-national-day",
+      "year": 2026,
+      "summary": "Saturday working day after the 2026 National Day Golden Week."
+    },
+    {
+      "date": "2027-01-31",
+      "periodId": "2027-cny",
+      "year": 2027,
+      "summary": "Sunday working day ahead of the 2027 Chinese New Year break — offices, schools and weekday rush-hour transit operate as a workday."
+    },
+    {
+      "date": "2027-02-14",
+      "periodId": "2027-cny",
+      "year": 2027,
+      "summary": "Sunday working day immediately after the 2027 Chinese New Year break — commuter rush and normal weekday work routines apply."
+    },
+    {
+      "date": "2027-05-08",
+      "periodId": "2027-labour-day",
+      "year": 2027,
+      "summary": "Saturday working day after the 2027 Labour Day break."
+    },
+    {
+      "date": "2027-09-26",
+      "periodId": "2027-national-day",
+      "year": 2027,
+      "summary": "Sunday working day ahead of the 2027 National Day Golden Week."
+    },
+    {
+      "date": "2027-10-09",
+      "periodId": "2027-national-day",
+      "year": 2027,
+      "summary": "Saturday working day after the 2027 National Day Golden Week."
+    }
+  ],
+  "festivalsNotHolidays": [
+    {
+      "date": "2027-02-20",
+      "year": 2027,
+      "name": "Lantern Festival",
+      "nameZh": "元宵节",
+      "note": "Traditional festival (15th day of the 1st lunar month). Normal working Saturday, not a public holiday, though lantern displays at parks and temples draw big evening crowds.",
+      "sourceIds": [
+        "hko-2027"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gov-holidays-2026",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm",
+      "title": "国务院办公厅关于2026年部分节假日安排的通知（国办发明电〔2025〕7号）",
+      "publisher": "State Council General Office (gov.cn)",
+      "kind": "government",
+      "publishedAt": "2025-11-04",
+      "checkedAt": "2026-10-16"
+    },
+    {
+      "id": "gov-holidays-2027",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+      "title": "国务院办公厅关于2027年部分节假日安排的通知（国办发明电〔2026〕10号）",
+      "publisher": "State Council General Office (gov.cn)",
+      "kind": "government",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-11-10"
+    },
+    {
+      "id": "state-council-decree-795",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6986380.htm",
+      "title": "国务院关于修改《全国年节及纪念日放假办法》的决定（国务院令第795号）",
+      "publisher": "State Council (gov.cn)",
+      "kind": "official",
+      "publishedAt": "2024-11-12",
+      "checkedAt": "2026-11-10"
+    },
+    {
+      "id": "hko-2027",
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2027e.txt",
+      "title": "Gregorian–Lunar Calendar Conversion Table of 2027",
+      "publisher": "Hong Kong Observatory",
+      "kind": "official",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "id": "12306-rules",
+      "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means3",
+      "title": "铁路互联网购票须知 (China Railway 12306 online ticket rules)",
+      "publisher": "China Railway 12306",
+      "kind": "official",
+      "publishedAt": null,
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "id": "bjd-2026-cny-trains",
+      "url": "https://news.bjd.com.cn/2026/01/31/11557117.shtml",
+      "title": "春节假期前夜火车票今日开抢",
+      "publisher": "Beijing Daily (京报网)",
+      "kind": "news",
+      "publishedAt": "2026-01-31",
+      "checkedAt": "2026-10-05"
+    },
+    {
+      "id": "ithome-12306",
+      "url": "https://www.ithome.com/0/926/396.htm",
+      "title": "12306 rail ticket 15-day advance rule Q&A summary",
+      "publisher": "ITHome",
+      "kind": "news",
+      "publishedAt": "2026-03-06",
+      "checkedAt": "2026-11-10"
+    }
+  ]
+}

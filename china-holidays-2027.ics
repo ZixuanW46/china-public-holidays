@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//China Footnotes//China Public Holidays Tool//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:China Public Holidays 2027 (China Footnotes)
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:2027-new-year@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:New Year's Day (元旦) — China Public Holiday
+DESCRIPTION:New Year's Day (元旦) — 3-day official State Council holid
+ ay period (2027-01-01 to 2027-01-03).\n\nClean 3-day weekend (Fri 1 Jan 
+ – Sun 3 Jan 2027) with no make-up workdays.\n\n12306 rail sale estimate
+  for 2027-01-01: 2026-12-18 (calculated as travel day minus 14 days from 
+ 12306's general 15-day rule).\n\nBusy short domestic break over Friday–
+ Sunday\; intercity rail tickets for 1 Jan open 15 days ahead (18 Dec 2026
+  under the general rule).\n\nFull details & sight rules: https://chinafoo
+ tnotes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-01-01&to=2
+ 027-01-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-cny@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270214
+SUMMARY:Chinese New Year (Spring Festival) (春节) — China Public Holid
+ ay
+DESCRIPTION:Chinese New Year (Spring Festival) (春节) — 9-day official
+  State Council holiday period (2027-02-05 to 2027-02-13).\n\n9-day break 
+ (Fri 5 Feb CNY Eve – Sat 13 Feb 2027). Sunday 31 Jan and Sunday 14 Feb 
+ 2027 are official make-up workdays.\n\n12306 rail sale estimate for 2027-
+ 02-05: 2027-01-22 (calculated as travel day minus 14 days from 12306's ge
+ neral 15-day rule).\n\nMon 8 Feb is a statutory holiday (Monday-closed mu
+ seums open per regular holiday rules)\, whereas Tue 9 Feb is an arranged 
+ rest day (verify Tuesday museums). Sanxingdui Museum closes on CNY Eve (F
+ ri 5 Feb). Train rush tickets open 15 days ahead.\n\nFull details & sight
+  rules: https://chinafootnotes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-02-05&to=2
+ 027-02-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-qingming@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+SUMMARY:Qingming Festival (清明节) — China Public Holiday
+DESCRIPTION:Qingming Festival (清明节) — 3-day official State Council
+  holiday period (2027-04-03 to 2027-04-05).\n\nNatural 3-day weekend (Sat
+  3 Apr – Mon 5 Apr 2027) with no make-up workdays.\n\n12306 rail sale e
+ stimate for 2027-04-03: 2027-03-20 (calculated as travel day minus 14 day
+ s from 12306's general 15-day rule).\n\nMon 5 Apr 2027 IS the statutory Q
+ ingming day\, so Monday-closed museums that exempt statutory holidays ope
+ n normally (some shift Tuesday closure to 6 Apr).\n\nFull details & sight
+  rules: https://chinafootnotes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-04-03&to=2
+ 027-04-05
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-labour-day@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:Labour Day (劳动节) — China Public Holiday
+DESCRIPTION:Labour Day (劳动节) — 5-day official State Council holida
+ y period (2027-05-01 to 2027-05-05).\n\n5-day break (Sat 1 May – Wed 5 
+ May 2027) plus Saturday 8 May 2027 make-up workday.\n\n12306 rail sale es
+ timate for 2027-05-01: 2027-04-17 (calculated as travel day minus 14 days
+  from 12306's general 15-day rule).\n\nMon 3 May\, Tue 4 May and Wed 5 Ma
+ y are arranged rest days rather than the 1–2 May statutory days\; major
+  museums usually open through the break by special notice\, so confirm da
+ ted holiday notices.\n\nFull details & sight rules: https://chinafootnote
+ s.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-05-01&to=2
+ 027-05-05
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-dragon-boat@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Dragon Boat Festival (端午节) — China Public Holiday
+DESCRIPTION:Dragon Boat Festival (端午节) — 1-day official State Coun
+ cil holiday period (2027-06-09 to 2027-06-09).\n\nSingle midweek Wednesda
+ y off (9 Jun 2027) with no weekend swap (不调休).\n\n12306 rail sale e
+ stimate for 2027-06-09: 2027-05-26 (calculated as travel day minus 14 day
+ s from 12306's general 15-day rule).\n\nFar less crowded than 3-day swapp
+ ed breaks\, and Wed 9 Jun is a statutory holiday so Wednesday-closed Shan
+ ghai Urban Planning Exhibition Hall falls under holiday-open rules.\n\nFu
+ ll details & sight rules: https://chinafootnotes.com/tools/holiday-calend
+ ar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-06-09&to=2
+ 027-06-09
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-mid-autumn@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Mid-Autumn Festival (中秋节) — China Public Holiday
+DESCRIPTION:Mid-Autumn Festival (中秋节) — 1-day official State Counc
+ il holiday period (2027-09-15 to 2027-09-15).\n\nSingle midweek Wednesday
+  off (15 Sep 2027) with no weekend swap (不调休).\n\n12306 rail sale e
+ stimate for 2027-09-15: 2027-09-01 (calculated as travel day minus 14 day
+ s from 12306's general 15-day rule).\n\nMild crowding compared with multi
+ -day breaks. Note Wed 15 Sep is statutory (check Shanghai Urban Planning 
+ Exhibition Hall holiday opening)\; National Day's Sun 26 Sep make-up work
+ day sits 11 days later.\n\nFull details & sight rules: https://chinafootn
+ otes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-09-15&to=2
+ 027-09-15
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-national-day@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271008
+SUMMARY:National Day Golden Week (国庆节) — China Public Holiday
+DESCRIPTION:National Day Golden Week (国庆节) — 7-day official State 
+ Council holiday period (2027-10-01 to 2027-10-07).\n\n7-day Golden Week (
+ Fri 1 Oct – Thu 7 Oct 2027). Sunday 26 Sep and Saturday 9 Oct 2027 are 
+ official make-up workdays.\n\n12306 rail sale estimate for 2027-10-01: 20
+ 27-09-17 (calculated as travel day minus 14 days from 12306's general 15-
+ day rule).\n\nPeak autumn travel week nationwide: museums typically publi
+ sh 1–7 Oct special opening notices covering Mon 4 Oct & Tue 5 Oct\, whi
+ le Zhejiang Provincial Museum shifts its Monday closure to the day after 
+ the holiday (8 Oct).\n\nFull details & sight rules: https://chinafootnote
+ s.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-10-01&to=2
+ 027-10-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeup-2027-01-31@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:China Make-up Workday (调休上班) — Sun
+DESCRIPTION:Official State Council make-up workday (调休上班) — offi
+ ces\, schools and commuter services run a weekday schedule.\n\nSunday wor
+ king day ahead of the 2027 Chinese New Year break — offices\, schools a
+ nd weekday rush-hour transit operate as a workday.\n\nSource & trip check
+ er: https://chinafootnotes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-01-31&to=2
+ 027-01-31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeup-2027-02-14@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:China Make-up Workday (调休上班) — Sun
+DESCRIPTION:Official State Council make-up workday (调休上班) — offi
+ ces\, schools and commuter services run a weekday schedule.\n\nSunday wor
+ king day immediately after the 2027 Chinese New Year break — commuter r
+ ush and normal weekday work routines apply.\n\nSource & trip checker: htt
+ ps://chinafootnotes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-02-14&to=2
+ 027-02-14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeup-2027-05-08@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:China Make-up Workday (调休上班) — Sat
+DESCRIPTION:Official State Council make-up workday (调休上班) — offi
+ ces\, schools and commuter services run a weekday schedule.\n\nSaturday w
+ orking day after the 2027 Labour Day break.\n\nSource & trip checker: htt
+ ps://chinafootnotes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-05-08&to=2
+ 027-05-08
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeup-2027-09-26@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:China Make-up Workday (调休上班) — Sun
+DESCRIPTION:Official State Council make-up workday (调休上班) — offi
+ ces\, schools and commuter services run a weekday schedule.\n\nSunday wor
+ king day ahead of the 2027 National Day Golden Week.\n\nSource & trip che
+ cker: https://chinafootnotes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-09-26&to=2
+ 027-09-26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeup-2027-10-09@chinafootnotes.com
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:China Make-up Workday (调休上班) — Sat
+DESCRIPTION:Official State Council make-up workday (调休上班) — offi
+ ces\, schools and commuter services run a weekday schedule.\n\nSaturday w
+ orking day after the 2027 National Day Golden Week.\n\nSource & trip chec
+ ker: https://chinafootnotes.com/tools/holiday-calendar
+URL:https://chinafootnotes.com/tools/holiday-calendar?from=2027-10-09&to=2
+ 027-10-09
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
